@@ -1,0 +1,64 @@
+nav{
+    background-image:url(tittle\ background.jpg) ;
+    background-size:cover;
+    
+
+    background-attachment: fixed;
+    min-width: 100vh;
+
+    display: flex;
+    padding: 0%;
+    margin: 0%;
+    
+}
+h1{
+    color: aliceblue;
+}
+a{
+    text-align: right;
+    color: blue;
+    margin: 20px;
+    ;
+
+}
+
+#abouttop{
+    padding-left: 50%;
+}
+h2{
+    display: block;
+    text-align: center;
+    margin: 10%;
+    padding-top: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#profile{
+    width: 20%;
+    height: 20%;
+    align-items: center;
+    border-radius: 50%;
+    margin-left: 42%;
+    margin-top: 20px;
+}
+#thiramai{
+    padding-left: 30%;
+}
+
+#velai{
+    padding-left: 30%;
+    padding-top: 02%;
+}
+
+footer{
+  background-image: url(backg.jpg);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: center;
+  background-color: aquamarine;
+  color:white ;
+}
+
+#thodar{
+    padding-left: 30%;
+}
